@@ -1,1 +1,1 @@
-# Gruppen und Themen
+- [Proposals](Proposals)
