@@ -1,1 +1,3 @@
-- [Proposals](Proposals)
+# Projekte
+
+- [Bezeichnung](link zu README), [Website](link), [Travis-Job](link), [Coveralls](link), ...
