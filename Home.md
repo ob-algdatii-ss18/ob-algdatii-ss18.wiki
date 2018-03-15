@@ -1,3 +1,4 @@
-# Projekte
+# Gruppen und Themen
 
-- [Bezeichnung](link zu README), [Website](link), [Travis-Job](link), [Coveralls](link), ...
+Erzeugen Sie eine neue Page und verlinken Sie sie hier.
+
