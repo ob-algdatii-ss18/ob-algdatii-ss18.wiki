@@ -1,1 +1,2 @@
 - [Ein toller Baum](https://github.com/ob-algdatii-ss18/leistungsnachweis-beispiel-team/issues/1)
+- [Sudokugenerierung](https://github.com/ob-algdatii-ss18/leistungsnachweis-algo/issues/1)
