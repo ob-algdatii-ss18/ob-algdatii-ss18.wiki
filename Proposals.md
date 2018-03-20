@@ -1,4 +1,5 @@
-- [Sudokugenerierung](https://github.com/ob-algdatii-ss18/leistungsnachweis-algo/issues/1)
-- [Maze Generator](https://github.com/ob-algdatii-ss18/leistungsnachweis-cas/issues/2)
-- [Sudokusolver](https://github.com/ob-algdatii-ss18/leistungsnachweis-mamatofe/issues/1)
-- [A*](https://github.com/ob-algdatii-ss18/leistungsnachweis-a-team-1/issues/1)
+- [Sudokugenerierung](https://github.com/ob-algdatii-ss18/leistungsnachweis-algo/issues/1) :white_check_mark:
+- [Maze Generator](https://github.com/ob-algdatii-ss18/leistungsnachweis-cas/issues/2) :white_check_mark:
+- [Sudokusolver](https://github.com/ob-algdatii-ss18/leistungsnachweis-mamatofe/issues/1) :white_check_mark:
+
+Den Haken (:white_check_mark:) setze [ich](https://github.com/obcode) sobald ich das Label `approved` gesetzt habe.
