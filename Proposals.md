@@ -1,3 +1,3 @@
 - [Sudokugenerierung](https://github.com/ob-algdatii-ss18/leistungsnachweis-algo/issues/1)
 - [Maze Generator](https://github.com/ob-algdatii-ss18/leistungsnachweis-cas/issues/2)
-- [Sudokusolver](https://github.com/ob-algdatii-ss18/leistungsnachweis-mamatofe)
+- [Sudokusolver](https://github.com/ob-algdatii-ss18/leistungsnachweis-mamatofe/issues/1)
