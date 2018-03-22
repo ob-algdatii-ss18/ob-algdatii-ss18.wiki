@@ -3,7 +3,7 @@
 - [Sudokusolver](https://github.com/ob-algdatii-ss18/leistungsnachweis-mamatofe/issues/1) :white_check_mark:
 - [A*](https://github.com/ob-algdatii-ss18/leistungsnachweis-a-team-1/issues/1) :white_check_mark:
 - [B-Bäume](https://github.com/ob-algdatii-ss18/leistungsnachweis-b-team/issues/1) :white_check_mark:
-- [Procedural World Generation](https://github.com/ob-algdatii-ss18/leistungsnachweis-dingo/issues/1)
+- [Procedural World Generation](https://github.com/ob-algdatii-ss18/leistungsnachweis-dingo/issues/1) :white_check_mark:
 - [Text Suche](https://github.com/ob-algdatii-ss18/leistungsnachweis-biene/issues/1) :white_check_mark:
 
 Den Haken (:white_check_mark:) setze [ich](https://github.com/obcode) sobald ich das Label `approved` gesetzt habe.
