@@ -5,7 +5,7 @@
 - [B-Bäume](https://github.com/ob-algdatii-ss18/leistungsnachweis-b-team/issues/1) :white_check_mark:
 - [Procedural World Generation](https://github.com/ob-algdatii-ss18/leistungsnachweis-dingo/issues/1) :white_check_mark:
 - [Text Suche](https://github.com/ob-algdatii-ss18/leistungsnachweis-biene/issues/1) :white_check_mark:
-- [Graphen faerbung](https://github.com/ob-algdatii-ss18/leistungsnachweis-hornet/issues/1)
+- [Graphen faerbung](https://github.com/ob-algdatii-ss18/leistungsnachweis-hornet/issues/1) ✅ 
 
 
 Den Haken (:white_check_mark:) setze [ich](https://github.com/obcode) sobald ich das Label `approved` gesetzt habe.
