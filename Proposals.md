@@ -8,5 +8,6 @@
 - [Graphen faerbung](https://github.com/ob-algdatii-ss18/leistungsnachweis-hornet/issues/1) :white_check_mark:
 - [Netzwerkrouting-Simulationstool](https://github.com/ob-algdatii-ss18/leistungsnachweis-iswurscht/issues/1) :white_check_mark:
 - [Hidato](https://github.com/ob-algdatii-ss18/leistungsnachweis-bugproducer/issues/1) :white_check_mark:
+- [RideDistributor](https://github.com/ob-algdatii-ss18/leistungsnachweis-ride-distributor/issues/1)
 
 Den Haken (:white_check_mark:) setze [ich](https://github.com/obcode) sobald ich das Label `approved` gesetzt habe.
