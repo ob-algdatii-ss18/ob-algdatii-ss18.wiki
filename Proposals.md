@@ -10,5 +10,6 @@
 - [Hidato](https://github.com/ob-algdatii-ss18/leistungsnachweis-bugproducer/issues/1) :white_check_mark:
 - [RideDistributor](https://github.com/ob-algdatii-ss18/leistungsnachweis-ride-distributor/issues/1) :white_check_mark:
 - [Q-Learning](https://github.com/ob-algdatii-ss18/leistungsnachweis-firststeptoworlddomination/issues/1)  :white_check_mark:
+- [Graphische Darstellung von Bäumen/Listen](https://github.com/ob-algdatii-ss18/leistungsnachweis-team-not-found/issues/1)
 
 Den Haken (:white_check_mark:) setze [ich](https://github.com/obcode) sobald ich das Label `approved` gesetzt habe.
