@@ -6,7 +6,7 @@ Es müssen nicht alle gleichmäßig vortragen, aber es müssen alle an der Präs
 
 ## 18.06.2018
 
-- 10:00: [Gruppe xy](link auf Repo)
+- 10:00: [Gruppe algo](https://github.com/ob-algdatii-ss18/leistungsnachweis-algo)
 - 10:15:
 - 10:30:
 - 10:45:
