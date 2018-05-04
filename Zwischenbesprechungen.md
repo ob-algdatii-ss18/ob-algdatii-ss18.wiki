@@ -6,7 +6,7 @@ Die Zeiten sind ungefähre Anhalte. Sobald die eine Gruppe fertig ist, kommt die
 ## 07.05.2018
 
 - 10:00: [Gruppe algo](https://github.com/ob-algdatii-ss18/leistungsnachweis-algo)
-- 10:15:
+- 10:15: [Gruppe hornet](https://github.com/ob-algdatii-ss18/leistungsnachweis-hornet)
 - 10:30:
 - 10:45:
 - 11:00:
