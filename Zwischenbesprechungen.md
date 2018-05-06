@@ -14,7 +14,7 @@ Die Zeiten sind ungefähre Anhalte. Sobald die eine Gruppe fertig ist, kommt die
 
 ## 08.05.2018
 
-- 15:15:
+- 15:15: [Gruppe bugproducer](https://github.com/ob-algdatii-ss18/leistungsnachweis-bugproducer)
 - 15:30:
 - 15:45:
 - 16:00:
