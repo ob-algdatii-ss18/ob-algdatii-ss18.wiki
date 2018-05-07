@@ -7,7 +7,7 @@ Die Zeiten sind ungefähre Anhalte. Sobald die eine Gruppe fertig ist, kommt die
 
 - 10:00: [Gruppe algo](https://github.com/ob-algdatii-ss18/leistungsnachweis-algo)
 - 10:15: [Gruppe hornet](https://github.com/ob-algdatii-ss18/leistungsnachweis-hornet)
-- 10:30:
+- 10:30: Dingo
 - 10:45:
 - 11:00: [Gruppe b-team](https://github.com/ob-algdatii-ss18/leistungsnachweis-b-team.git)
 - 11:15:
