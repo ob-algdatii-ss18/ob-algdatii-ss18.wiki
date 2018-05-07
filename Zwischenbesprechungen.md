@@ -9,7 +9,7 @@ Die Zeiten sind ungefähre Anhalte. Sobald die eine Gruppe fertig ist, kommt die
 - 10:15: [Gruppe hornet](https://github.com/ob-algdatii-ss18/leistungsnachweis-hornet)
 - 10:30:
 - 10:45:
-- 11:00:
+- 11:00: [Gruppe b-team](https://github.com/ob-algdatii-ss18/leistungsnachweis-b-team.git)
 - 11:15:
 
 ## 08.05.2018
