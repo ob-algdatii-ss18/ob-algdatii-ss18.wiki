@@ -19,4 +19,4 @@ Die Zeiten sind ungefähre Anhalte. Sobald die eine Gruppe fertig ist, kommt die
 - 15:45:
 - 16:00:
 - 16:15:
-- 16:30:
+- 16:30: Sudoku solver
