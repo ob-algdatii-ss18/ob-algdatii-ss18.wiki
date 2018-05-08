@@ -16,7 +16,7 @@ Die Zeiten sind ungefähre Anhalte. Sobald die eine Gruppe fertig ist, kommt die
 
 - 15:15: [Gruppe bugproducer](https://github.com/ob-algdatii-ss18/leistungsnachweis-bugproducer)
 - 15:30: [Gruppe firststeptoworlddomination](https://github.com/ob-algdatii-ss18/leistungsnachweis-firststeptoworlddomination)
-- 15:45:
+- 15:45: Binärbäume
 - 16:00:
 - 16:15: [Gruppe A-Team 1](https://github.com/ob-algdatii-ss18/leistungsnachweis-a-team-1)
 - 16:30: Sudoku solver
