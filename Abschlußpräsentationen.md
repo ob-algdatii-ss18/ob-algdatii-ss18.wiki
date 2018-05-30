@@ -16,7 +16,7 @@ Es müssen nicht alle gleichmäßig vortragen, aber es müssen alle an der Präs
 ## 19.06.2018
 
 - 15:15:
-- 15:30:
+- 15:30: [Gruppe Agent007](https://github.com/ob-algdatii-ss18/leistungsnachweis-firststeptoworlddomination)
 - 15:45:
 - 16:00:
 - 16:15:
