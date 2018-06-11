@@ -11,7 +11,7 @@ Es müssen nicht alle gleichmäßig vortragen, aber es müssen alle an der Präs
 - 08:45:
 - 09:00: [Gruppe Agent007](https://github.com/ob-algdatii-ss18/leistungsnachweis-firststeptoworlddomination)
 - 09:15: [Gruppe B-Team](https://github.com/ob-algdatii-ss18/leistungsnachweis-b-team)
-- 09:30:
+- 09:30: [Gruppe A-Team](https://github.com/ob-algdatii-ss18/leistungsnachweis-a-team-1)
 
 - 10:00: [Gruppe algo](https://github.com/ob-algdatii-ss18/leistungsnachweis-algo)
 - 10:15: [Gruppe curl parrot.live](https://github.com/ob-algdatii-ss18/leistungsnachweis-ride-distributor)
