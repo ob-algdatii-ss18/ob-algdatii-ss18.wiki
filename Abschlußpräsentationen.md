@@ -8,7 +8,7 @@ Es müssen nicht alle gleichmäßig vortragen, aber es müssen alle an der Präs
 
 - 08:15:
 - 08:30:
-- 08:45:
+- 08:45: [Gruppe Sudoku solver](https://github.com/ob-algdatii-ss18/leistungsnachweis-mamatofe)
 - 09:00: [Gruppe Agent007](https://github.com/ob-algdatii-ss18/leistungsnachweis-firststeptoworlddomination)
 - 09:15: [Gruppe B-Team](https://github.com/ob-algdatii-ss18/leistungsnachweis-b-team)
 - 09:30: [Gruppe A-Team](https://github.com/ob-algdatii-ss18/leistungsnachweis-a-team-1)
