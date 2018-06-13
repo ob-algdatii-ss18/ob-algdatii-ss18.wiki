@@ -7,14 +7,14 @@ Es müssen nicht alle gleichmäßig vortragen, aber es müssen alle an der Präs
 ## 18.06.2018
 
 - 08:15:
-- 08:30:
+- 08:30: [Gruppe curl parrot.live](https://github.com/ob-algdatii-ss18/leistungsnachweis-ride-distributor)
 - 08:45: [Gruppe Sudoku solver](https://github.com/ob-algdatii-ss18/leistungsnachweis-mamatofe)
 - 09:00: [Gruppe Agent007](https://github.com/ob-algdatii-ss18/leistungsnachweis-firststeptoworlddomination)
 - 09:15: [Gruppe B-Team](https://github.com/ob-algdatii-ss18/leistungsnachweis-b-team)
 - 09:30: [Gruppe A-Team](https://github.com/ob-algdatii-ss18/leistungsnachweis-a-team-1)
 
 - 10:00: [Gruppe algo](https://github.com/ob-algdatii-ss18/leistungsnachweis-algo)
-- 10:15: [Gruppe curl parrot.live](https://github.com/ob-algdatii-ss18/leistungsnachweis-ride-distributor)
+- 10:15:
 - 10:30: [Gruppe Perlin](https://github.com/ob-algdatii-ss18/leistungsnachweis-dingo)
 - 10:45:
 - 11:00:
