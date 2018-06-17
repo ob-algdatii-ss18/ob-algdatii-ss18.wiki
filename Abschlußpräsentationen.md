@@ -17,5 +17,5 @@ Es müssen nicht alle gleichmäßig vortragen, aber es müssen alle an der Präs
 - 10:15: [Gruppe bugproducer](https://github.com/ob-algdatii-ss18/leistungsnachweis-bugproducer)
 - 10:30: [Gruppe Perlin](https://github.com/ob-algdatii-ss18/leistungsnachweis-dingo)
 - 10:45: [Gruppe is wurscht](https://github.com/ob-algdatii-ss18/leistungsnachweis-iswurscht)
-- 11:00:
+- 11:00: [Gruppe cas}(https://github.com/ob-algdatii-ss18/leistungsnachweis-cas)
 - 11:15: [Gruppe hornet, Graphen faerbung](https://github.com/ob-algdatii-ss18/leistungsnachweis-hornet/issues/1)
