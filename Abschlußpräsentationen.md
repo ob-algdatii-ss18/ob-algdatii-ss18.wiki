@@ -18,4 +18,4 @@ Es müssen nicht alle gleichmäßig vortragen, aber es müssen alle an der Präs
 - 10:30: [Gruppe Perlin](https://github.com/ob-algdatii-ss18/leistungsnachweis-dingo)
 - 10:45:
 - 11:00:
-- 11:15:
+- 11:15: [Graphen faerbung](https://github.com/ob-algdatii-ss18/leistungsnachweis-hornet/issues/1)
