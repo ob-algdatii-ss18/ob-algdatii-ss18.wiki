@@ -14,7 +14,7 @@ Es müssen nicht alle gleichmäßig vortragen, aber es müssen alle an der Präs
 - 09:30: [Gruppe A-Team](https://github.com/ob-algdatii-ss18/leistungsnachweis-a-team-1)
 
 - 10:00: [Gruppe algo](https://github.com/ob-algdatii-ss18/leistungsnachweis-algo)
-- 10:15:
+- 10:15: [Gruppe bugproducer](https://github.com/ob-algdatii-ss18/leistungsnachweis-bugproducer)
 - 10:30: [Gruppe Perlin](https://github.com/ob-algdatii-ss18/leistungsnachweis-dingo)
 - 10:45:
 - 11:00:
