@@ -5,4 +5,6 @@
 
 * **B-Baum** *Raphael Furch, Wolfgang Gabler, Matthias Herpers, Michael Schmid* ([Website](https://ob-algdatii-ss18.github.io/leistungsnachweis-b-team/), [Repo](https://github.com/ob-algdatii-ss18/leistungsnachweis-b-team), [Travis](https://travis-ci.org/ob-algdatii-ss18/leistungsnachweis-b-team), [Coveralls](https://coveralls.io/github/ob-algdatii-ss18/leistungsnachweis-b-team?branch=master))
 
+* **Sudoku-Solver** *Thomas Großbeck, Markus Krahl, Felix Maurer, Marita Segl* ([Website](https://ob-algdatii-ss18.github.io/leistungsnachweis-mamatofe/), [Repo](https://github.com/ob-algdatii-ss18/leistungsnachweis-mamatofe), [Travis](https://travis-ci.org/ob-algdatii-ss18/leistungsnachweis-mamatofe), [Coveralls](https://coveralls.io/github/ob-algdatii-ss18/leistungsnachweis-mamatofe?branch=master))
+
 Erzeugen Sie eine neue Page und verlinken Sie sie hier.
