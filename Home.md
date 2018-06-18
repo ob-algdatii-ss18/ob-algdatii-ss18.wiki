@@ -14,6 +14,6 @@
 
 * **Hidato** *Johannes Arzt, Mark Tripolt, Tom Maier* ([Website](https://ob-algdatii-ss18.github.io/leistungsnachweis-bugproducer/), [Repo](https://github.com/ob-algdatii-ss18/leistungsnachweis-bugproducer), [Travis](https://travis-ci.org/ob-vss-ss18/ppl-reservation), [Coveralls](https://coveralls.io/github/ob-algdatii-ss18/leistungsnachweis-bugproducer?branch=master/))
 * **Text Suche** *Sebastian Balz*
-([Website](https://ob-algdatii-ss18.github.io/leistungsnachweis-biene/), [Repo] (https://github.com/ob-algdatii-ss18/leistungsnachweis-biene), [Coveralls] (https://coveralls.io/github/ob-algdatii-ss18/leistungsnachweis-biene?branch=master/))
+([Website](https://ob-algdatii-ss18.github.io/leistungsnachweis-biene/), [Repo](https://github.com/ob-algdatii-ss18/leistungsnachweis-biene), [Travis](https://travis-ci.org/ob-vss-ss18/ppl-reservation), [Coveralls](https://coveralls.io/github/ob-algdatii-ss18/leistungsnachweis-biene?branch=master/))
 
 Erzeugen Sie eine neue Page und verlinken Sie sie hier.
