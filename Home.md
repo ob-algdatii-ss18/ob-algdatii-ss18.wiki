@@ -3,5 +3,6 @@
 
 * **Graph Coloring** *Alioun Diagne, Markus Kral* ([Website](https://ob-algdatii-ss18.github.io/leistungsnachweis-hornet/), [Repo](https://github.com/ob-algdatii-ss18/leistungsnachweis-hornet), [Travis](https://travis-ci.org/ob-algdatii-ss18/leistungsnachweis-hornet), [Coveralls](https://coveralls.io/github/ob-algdatii-ss18/leistungsnachweis-hornet?branch=master))
 
-Erzeugen Sie eine neue Page und verlinken Sie sie hier.
+* **B-Baum** *Raphael Furch, Wolfgang Gabler, Matthias Herpers, Michael Schmid* ([Website](https://ob-algdatii-ss18.github.io/leistungsnachweis-b-team/), [Repo](https://github.com/ob-algdatii-ss18/leistungsnachweis-b-team), [Travis](https://travis-ci.org/ob-algdatii-ss18/leistungsnachweis-b-team), [Coveralls](https://coveralls.io/github/ob-algdatii-ss18/leistungsnachweis-b-team?branch=master))
 
+Erzeugen Sie eine neue Page und verlinken Sie sie hier.
