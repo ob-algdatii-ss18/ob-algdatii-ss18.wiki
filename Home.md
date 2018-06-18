@@ -10,6 +10,6 @@
 * **Perlin Noise** *Chris Brammer, Sven Schatter, Oliver Hauser, Michael Eggers* ([Repo](https://github.com/ob-algdatii-ss18/leistungsnachweis-dingo), [Travis](https://travis-ci.org/ob-algdatii-ss18/leistungsnachweis-dingo)
 
 
-* **Sudokugenerierung** *Christian Keller, Andreas Neumeier, Tobias Redl* ([Repo](https://github.com/ob-algodatii-ss18/leistungsnachweis-algo), [Travis](https://travis-ci.org/ob-algdatii-ss18/leistungsnachweis-algo), [Coveralls](https://coveralls.io/github/ob-algdatii-ss18/leistungsnachweis-algo/))
+* **Sudokugenerierung** *Christian Keller, Andreas Neumeier, Tobias Redl* ([Repo](https://github.com/ob-algdatii-ss18/leistungsnachweis-algo), [Travis](https://travis-ci.org/ob-algdatii-ss18/leistungsnachweis-algo), [Coveralls](https://coveralls.io/github/ob-algdatii-ss18/leistungsnachweis-algo/))
 
 Erzeugen Sie eine neue Page und verlinken Sie sie hier.
