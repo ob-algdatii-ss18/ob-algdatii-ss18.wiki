@@ -7,7 +7,7 @@
 
 * **Sudoku-Solver** *Thomas Großbeck, Markus Krahl, Felix Maurer, Marita Segl* ([Website](https://ob-algdatii-ss18.github.io/leistungsnachweis-mamatofe/), [Repo](https://github.com/ob-algdatii-ss18/leistungsnachweis-mamatofe), [Travis](https://travis-ci.org/ob-algdatii-ss18/leistungsnachweis-mamatofe), [Coveralls](https://coveralls.io/github/ob-algdatii-ss18/leistungsnachweis-mamatofe?branch=master))
 
-* **Perlin Noise** *Chris Brammer, Sven Schatter, Oliver Hauser, Michael Eggers* ([Website](https://ob-algdatii-ss18.github.io/leistungsnachweis-dingo/), [Repo](https://github.com/ob-algdatii-ss18/leistungsnachweis-dingo), [Travis](https://travis-ci.org/ob-algdatii-ss18/leistungsnachweis-dingo))
+* **Perlin Noise** *Chris Brammer, Sven Schatter, Oliver Hauser, Michael Eggers* ([Website](https://ob-algdatii-ss18.github.io/leistungsnachweis-dingo/), [Doku](https://ob-algdatii-ss18.github.io/leistungsnachweis-dingo/docs/html/files.html), [Repo](https://github.com/ob-algdatii-ss18/leistungsnachweis-dingo), [Travis](https://travis-ci.org/ob-algdatii-ss18/leistungsnachweis-dingo))
 
 
 * **Sudokugenerierung** *Christian Keller, Andreas Neumeier, Tobias Redl* ([Repo](https://github.com/ob-algdatii-ss18/leistungsnachweis-algo), [Travis](https://travis-ci.org/ob-algdatii-ss18/leistungsnachweis-algo), [Coveralls](https://coveralls.io/github/ob-algdatii-ss18/leistungsnachweis-algo/))
