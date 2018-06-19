@@ -1,6 +1,8 @@
 # Gruppen und Themen
 * **RideDistributor** *David Askari, Robin Wismeth* ([Webseite](https://ob-algdatii-ss18.github.io/leistungsnachweis-ride-distributor/), [Repo](https://github.com/ob-algdatii-ss18/leistungsnachweis-ride-distributor), [Travis](https://travis-ci.org/ob-algdatii-ss18/leistungsnachweis-ride-distributor/))
 
+* **Reinforcement Learning** *Jonas Goltz, Caro Direnberger, Juliane Seidl* ([Webseite](https://ob-algdatii-ss18.github.io/leistungsnachweis-firststeptoworlddomination/), [Repo](https://github.com/ob-algdatii-ss18/leistungsnachweis-firststeptoworlddomination), [Travis](https://travis-ci.org/ob-algdatii-ss18/leistungsnachweis-firststeptoworlddomination))
+
 * **Graph Coloring** *Alioun Diagne, Markus Kral* ([Website](https://ob-algdatii-ss18.github.io/leistungsnachweis-hornet/), [Repo](https://github.com/ob-algdatii-ss18/leistungsnachweis-hornet), [Travis](https://travis-ci.org/ob-algdatii-ss18/leistungsnachweis-hornet), [Coveralls](https://coveralls.io/github/ob-algdatii-ss18/leistungsnachweis-hornet?branch=master))
 
 * **B-Baum** *Raphael Furch, Wolfgang Gabler, Matthias Herpers, Michael Schmid* ([Website](https://ob-algdatii-ss18.github.io/leistungsnachweis-b-team/), [Repo](https://github.com/ob-algdatii-ss18/leistungsnachweis-b-team), [Travis](https://travis-ci.org/ob-algdatii-ss18/leistungsnachweis-b-team), [Coveralls](https://coveralls.io/github/ob-algdatii-ss18/leistungsnachweis-b-team?branch=master))
