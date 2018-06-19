@@ -16,7 +16,7 @@
 * **Text Suche** *Sebastian Balz*
 ([Website](https://ob-algdatii-ss18.github.io/leistungsnachweis-biene/), [Repo](https://github.com/ob-algdatii-ss18/leistungsnachweis-biene), [Travis](https://travis-ci.org/ob-algdatii-ss18/leistungsnachweis-biene), [Coveralls](https://coveralls.io/github/ob-algdatii-ss18/leistungsnachweis-biene?branch=master/))
 
-* **A Stern Algorithmus** *[NikitaHans], Paul Masch, Ömer Ergan, Jannes Kretschmer*
+* **A Stern Algorithmus** *Nikita Hans, Paul Masch, Ömer Ergan, Jannes Kretschmer*
 ([Website](https://ob-algdatii-ss18.github.io/leistungsnachweis-a-team-1/), [Repo](https://github.com/ob-algdatii-ss18/leistungsnachweis-a-team-1), [Travis](https://travis-ci.org/ob-algdatii-ss18/leistungsnachweis-a-team-1), [Coveralls](https://coveralls.io/github/ob-algdatii-ss18/leistungsnachweis-a-team-1?branch=testing))
 
 Erzeugen Sie eine neue Page und verlinken Sie sie hier.
