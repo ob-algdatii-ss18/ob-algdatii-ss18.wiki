@@ -21,7 +21,7 @@
 * **A Stern Algorithmus** *Nikita Hans, Paul Masch, Ömer Ergan, Jannes Kretschmer*
 ([Website](https://ob-algdatii-ss18.github.io/leistungsnachweis-a-team-1/), [Repo](https://github.com/ob-algdatii-ss18/leistungsnachweis-a-team-1), [Travis](https://travis-ci.org/ob-algdatii-ss18/leistungsnachweis-a-team-1), [Coveralls](https://coveralls.io/github/ob-algdatii-ss18/leistungsnachweis-a-team-1?branch=testing))
 
-* *Maze Generator** *Sebastian Hartl, Christoph Hahn, Anja Wimmer*
+* **Maze Generator** *Sebastian Hartl, Christoph Hahn, Anja Wimmer*
 ([Website](https://ob-algdatii-ss18.github.io/leistungsnachweis-cas/), [Repo](https://github.com/ob-algdatii-ss18/leistungsnachweis-cas), [Travis](https://travis-ci.org/ob-algdatii-ss18/leistungsnachweis-cas), [Coveralls](https://coveralls.io/github/ob-algdatii-ss18/leistungsnachweis-cas))
 
 Erzeugen Sie eine neue Page und verlinken Sie sie hier.
