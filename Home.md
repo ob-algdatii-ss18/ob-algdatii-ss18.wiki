@@ -24,4 +24,7 @@
 * **Maze Generator** *Sebastian Hartl, Christoph Hahn, Anja Wimmer*
 ([Website](https://ob-algdatii-ss18.github.io/leistungsnachweis-cas/), [Repo](https://github.com/ob-algdatii-ss18/leistungsnachweis-cas), [Travis](https://travis-ci.org/ob-algdatii-ss18/leistungsnachweis-cas), [Coveralls](https://coveralls.io/github/ob-algdatii-ss18/leistungsnachweis-cas))
 
+* **Network Simulation** *Max Lipp, Elias Porcio*
+([Website](https://ob-algdatii-ss18.github.io/leistungsnachweis-iswurscht/), [Repo](https://github.com/ob-algdatii-ss18/leistungsnachweis-iswurscht), [Travis](https://travis-ci.org/ob-algdatii-ss18/leistungsnachweis-iswurscht), [Coveralls](https://coveralls.io/github/ob-algdatii-ss18/leistungsnachweis-iswurscht))
+
 Erzeugen Sie eine neue Page und verlinken Sie sie hier.
